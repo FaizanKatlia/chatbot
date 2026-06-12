@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.sock
+chatbot.sock
+db.sqlite3
+chroma_store/
+*.log
+.vscode/
